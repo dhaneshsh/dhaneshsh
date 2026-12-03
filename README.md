@@ -13,7 +13,7 @@
 
 </div>
 
----
+
 
 ## Dashboard
 
@@ -33,51 +33,11 @@
 ### Live metrics
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=dhaneshsh&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=D97757&icon_color=58a6ff&text_color=c9d1d9&border_color=D97757&border_radius=16&text_bold=true&count_private=true&include_all_commits=true&rank_icon=percentile&custom_title=GitHub%20Dashboard" alt="Stats" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhaneshsh&layout=donut&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=D97757&border_color=D97757&border_radius=16&text_bold=true&langs_count=6&hide=html,css&custom_title=Stack%20Donut" alt="Donut languages" />
-</p>
-
-###. Classic Stats + Languages (Updated)
-<p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=dhaneshsh&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=D97757&icon_color=58a6ff&text_color=c9d1d9&border_color=D97757&border_radius=16&count_private=true&include_all_commits=true" alt="Stats" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhaneshsh&layout=donut&theme=tokyonight&bg_color=0d1117&title_color=D97757&border_color=D97757&border_radius=16&langs_count=6&hide=html,css" alt="Languages" />
-</p>
-
-### Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dhaneshsh&theme=tokyonight&hide_border=false&background=0d1117&stroke=D97757&ring=D97757&fire=D97757&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=D97757&sideLabels=D97757&dates=c9d1d9" alt="GitHub Streak" />
-</p>
-### Compact Stats + Languages side-by-side
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=dhaneshsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=D97757&icon_color=58a6ff&text_color=c9d1d9&count_private=true" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhaneshsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=D97757&text_color=c9d1d9&langs_count=8" />
-</p>
-### Recent Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dhaneshsh&theme=tokyo-night&bg_color=0d1117&color=D97757&line=58a6ff&point=c9d1d9&area=true&hide_border=true" alt="Activity Graph" />
-</p>
-
-### GitHub Dashboard
-
-<p align="center">
-  <img width="100%" src="https://github-stats-extended.vercel.app/api?username=dhaneshsh&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0d1117&title_color=D97757&icon_color=58a6ff&text_color=c9d1d9&border_color=D97757&border_radius=16&count_private=true&include_all_commits=true&rank_icon=percentile&custom_title=GitHub%20Dashboard" alt="GitHub Stats" />
-</p>
-### Languages only (different layouts)
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhaneshsh&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=D97757&hide_border=true&langs_count=8" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhaneshsh&layout=donut&theme=tokyonight&bg_color=0d1117&title_color=D97757&border_color=D97757&langs_count=6" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhaneshsh&layout=pie&theme=tokyonight&bg_color=0d1117&title_color=D97757&langs_count=6" />
-### Combined “Pro” look (Stats + Streak + Languages)
-<p align="center">
   <img width="49%" src="https://github-stats-extended.vercel.app/api?username=dhaneshsh&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=D97757&icon_color=58a6ff&text_color=c9d1d9&border_color=D97757&border_radius=12&count_private=true" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=dhaneshsh&theme=tokyonight&background=0d1117&stroke=D97757&ring=D97757&fire=D97757&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=D97757&sideLabels=D97757&dates=c9d1d9" />
 </p>
 
-<p align="center">
-  <img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhaneshsh&layout=donut&theme=tokyonight&bg_color=0d1117&title_color=D97757&border_color=D97757&langs_count=6&hide=html,css" />
-</p>
----
+
 
 ## Tech stack
 
@@ -112,8 +72,6 @@
 | **Claude engineering** | Claude API · structured outputs · tool use · review before merge |
 | **Quality** | Human-in-the-loop, conventions, no secrets in prompts |
 
----
-
 ## Claude & AI automation
 
 <div align="center">
@@ -145,7 +103,6 @@
 
 </div>
 
----
 
 ## Activity
 
